@@ -114,7 +114,7 @@ export function TrustStripSection() {
               {/* CTA Button */}
               <div>
                 <a
-                  href="cal.id/sanket-bolinjkar/discovery-call"
+                  href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

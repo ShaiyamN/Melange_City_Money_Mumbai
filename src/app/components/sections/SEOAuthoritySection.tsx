@@ -4,11 +4,11 @@ import { PrimaryButton } from "@/app/components/buttons/PrimaryButton";
 
 const checklistItems = [
   "High-intent keyword capture",
-  "Local visibility and Maps relevance",
-  "Structured FAQs and schema",
+  "Local visibility and Google Maps relevance",
+  "Structured FAQs and schema markup",
   "Internal linking architecture",
   "Authority-building content",
-  "Conversion-focused landing structure",
+  "Conversion-focused landing page structure",
 ];
 
 export function SEOAuthoritySection() {
@@ -55,10 +55,7 @@ export function SEOAuthoritySection() {
             </span>
           </h2>
           <p className="text-[18px] md:text-[20px] lg:text-[22px] text-[#CBD5E1] leading-relaxed max-w-4xl mx-auto">
-            Ranking in Mumbai requires structured content, local intent
-            targeting, technical optimisation, and trust signals that compound
-            over time to create sustainable visibility and consistent inbound
-            demand.
+            Ranking in Mumbai requires more than technical SEO hygiene. It requires structured content architecture, local intent targeting, and trust signals that compound over time. We optimise for such commercial outcomes.
           </p>
         </div>
 
@@ -96,7 +93,7 @@ export function SEOAuthoritySection() {
         {/* CTA Button */}
         <div className="flex justify-center">
           <a
-            href="cal.id/sanket-bolinjkar/discovery-call"
+            href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
             target="_blank"
             rel="noopener noreferrer"
           >

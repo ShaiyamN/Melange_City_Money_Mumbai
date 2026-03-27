@@ -5,17 +5,17 @@ import { PrimaryButton } from '@/app/components/buttons/PrimaryButton';
 const advantages = [
   {
     title: 'Commercial Intent Planning',
-    description: 'Keyword and acquisition strategy built around real buyer behaviour in Mumbai, not informational traffic that fails to convert.',
+    description: 'Keyword strategy and acquisition architecture built around how buyers actually search, not informational volume that inflates reporting, but commercial terms that fill pipelines.',
     gradient: 'from-[#D540FF] to-[#7F4EFF]'
   },
   {
     title: 'Search Authority Engine',
-    description: 'Structured SEO systems designed to build durable rankings, topical authority, and long-term visibility in competitive sectors.',
+    description: "Structured SEO systems built to create durable first-page rankings, topical authority, and long-term visibility in Mumbai's most commercially competitive sectors, so your brand becomes the credible default, not just a result.",
     gradient: 'from-[#7F4EFF] to-[#3858FF]'
   },
   {
     title: 'Paid Growth That Scales',
-    description: 'Media buying optimised for profitability, efficiency, and sustainable customer acquisition.',
+    description: "Google Ads managed for profitability. CPCs tuned to Mumbai's real market, quality scores continuously improved, and campaign decisions made on cost-per-qualified-lead, not click-through rate.",
     gradient: 'from-[#D540FF] to-[#3858FF]'
   }
 ];
@@ -93,7 +93,7 @@ export function MelangeAdvantageSection() {
           </h2>
           
           <p className="text-[18px] md:text-[20px] lg:text-[22px] text-[#CBD5E1] leading-relaxed max-w-3xl mx-auto">
-            We focus on commercial outcomes, qualified lead generation, and sustainable acquisition cost rather than vanity metrics or short-term traffic spikes.
+            Every strategy built is measured against one output: qualified leads that convert to revenue. That's what we optimize for. That's the only metric that matters.
           </p>
         </div>
 

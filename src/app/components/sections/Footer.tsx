@@ -87,7 +87,7 @@ export function Footer() {
     { label: "United Kingdom", href: "https://melangedigital.co/uk" },
     { label: "United Arab Emirates", href: "https://melangedigital.co/uae" },
     { label: "Singapore", href: "https://melangedigital.co/singapore" },
-    { label: "Africa", href: "https://melangedigital.co/africa" },
+    { label: "Zambia", href: "https://melangedigital.co/zambia" },
   ];
 
   return (
@@ -129,7 +129,7 @@ export function Footer() {
               transition={{ type: "spring", stiffness: 300 }}
             >
               <a
-                href="cal.id/sanket-bolinjkar/discovery-call"
+                href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-[#8b2fc9] text-white font-medium text-[16px] px-8 py-4 rounded-full hover:bg-[#a035e0] transition-colors"

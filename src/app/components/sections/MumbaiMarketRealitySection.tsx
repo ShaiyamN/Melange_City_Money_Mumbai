@@ -5,27 +5,27 @@ import { PrimaryButton } from "@/app/components/buttons/PrimaryButton";
 const marketRealities = [
   {
     number: "01",
-    title: "Local intent and Maps visibility drive discovery",
+    title: "Local Intent and Maps Visibility ",
     description:
-      "Geographic visibility in Google Maps and local search is critical for capturing high-intent Mumbai customers.",
+      "Mumbai buyers from Andheri to South Mumbai use Google Maps and local search to build their shortlist before they ever visit a website. If you're not visible there, you don't exist to a significant portion of your target audience.",
   },
   {
     number: "02",
-    title: "Premium competition exists in every sector",
+    title: "Sector Authority Over Generic Presence",
     description:
-      "Mumbai markets are saturated with well-funded brands competing aggressively for the same search terms.",
+      "In services like fintech, real estate, healthcare, and D2C sectors, generic SEO tactics are absorbed and outranked by brands that have invested in topical authority and structured content architecture. ",
   },
   {
     number: "03",
-    title: "Trust signals matter more than raw traffic volume",
+    title: "Social Proof and Reviews ",
     description:
-      "Authority, reviews, and credibility indicators determine who converts visitors into customers.",
+      "Mumbai's B2B and B2C buyers check Google reviews, scan case studies, and evaluate digital credibility before a first call. Your digital trust infrastructure must be working before your marketing spend does.",
   },
   {
     number: "04",
-    title: "Execution must be fast, multi-channel, and precise",
+    title: "Execution Speed and Channel Integration ",
     description:
-      "Success requires coordinated SEO, paid media, and conversion optimization working in sync.",
+      "Mumbai's commercial pace is unforgiving. Brands running SEO, paid search, and CRO as isolated channels leave compounding advantage on the table. Integrated systems with shared data and unified reporting move faster and convert higher.",
   },
 ];
 
@@ -112,10 +112,7 @@ export function MumbaiMarketRealitySection() {
 
           {/* Supporting text */}
           <p className="text-[18px] md:text-[20px] lg:text-[22px] leading-[1.6] text-black/70 max-w-[900px] mx-auto mb-8">
-            Leading Digital Marketing Agency in Mumbai is a high-trust,
-            high-competition environment where buyers compare instantly and
-            authority determines visibility. Generic marketing fails. Precision
-            execution wins.{" "}
+            Mumbai is India's highest-volume, highest-competition digital advertising market. CPCs are rising sharply, and the agencies spending the most on their own ads are not necessarily the ones producing the best results for clients. The brands that win in Mumbai don't outspend they out-system.{" "}
           </p>
         </div>
 

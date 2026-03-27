@@ -88,7 +88,7 @@ export function HeroSection() {
             style={{ cursor: "pointer" }}
           >
             <a
-              href="cal.id/sanket-bolinjkar/discovery-call"
+              href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -97,7 +97,7 @@ export function HeroSection() {
               </PrimaryButton>
             </a>
             <a
-              href="cal.id/sanket-bolinjkar/discovery-call"
+              href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -110,7 +110,7 @@ export function HeroSection() {
           {/* Secondary CTA with trust text */}
           <div className="flex flex-col items-center">
             <a
-              href="cal.id/sanket-bolinjkar/discovery-call"
+              href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -122,7 +122,7 @@ export function HeroSection() {
               </PrimaryButton>
             </a>
             <a
-              href="cal.id/sanket-bolinjkar/discovery-call"
+              href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
               target="_blank"
               rel="noopener noreferrer"
             >

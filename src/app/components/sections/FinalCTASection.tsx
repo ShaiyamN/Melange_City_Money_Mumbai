@@ -92,8 +92,7 @@ export function FinalCTASection() {
             className={`text-xl md:text-2xl text-[#CBD5E1] max-w-3xl mx-auto mb-12 leading-relaxed ${subtitleVisible ? "opacity-100" : "opacity-0"}`}
             style={{ transition: "opacity 0.5s ease-in-out" }}
           >
-            Let's build a structured search and paid growth engine aligned with
-            real commercial outcomes and long-term expansion in the Mumbai.
+            Let's build a structured search and paid growth engine for your Mumbai business aligned with real commercial outcomes and built for long-term market leadership.
           </p>
 
           <div
@@ -101,7 +100,7 @@ export function FinalCTASection() {
             style={{ transition: "opacity 0.5s ease-in-out" }}
           >
             <a
-              href="cal.id/sanket-bolinjkar/discovery-call"
+              href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -110,7 +109,7 @@ export function FinalCTASection() {
               </PrimaryButton>
             </a>
             <a
-              href="cal.id/sanket-bolinjkar/discovery-call"
+              href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
               target="_blank"
               rel="noopener noreferrer"
             >

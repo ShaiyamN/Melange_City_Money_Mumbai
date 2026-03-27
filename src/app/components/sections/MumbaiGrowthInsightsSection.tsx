@@ -98,7 +98,7 @@ export function MumbaiGrowthInsightsSection() {
           </h2>
           
           <p className="text-lg md:text-xl text-black/60 max-w-3xl mx-auto leading-relaxed">
-            Practical guides covering SEO, Google Ads, local visibility, and full-funnel acquisition strategy in Mumbai.
+            Practical guides for business owners and marketing leaders, covering SEO strategy, Google Ads performance, conversion optimisation, and acquisition insights built for India's most commercially competitive digital market.
           </p>
         </div>
 

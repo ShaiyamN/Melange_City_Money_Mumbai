@@ -82,7 +82,7 @@ export function CompanyRegistrationSection() {
                     Registered Office
                   </p>
                   <p className="text-base lg:text-lg font-semibold text-gray-900 leading-tight mb-2">
-                    Address: <span className="text-gray-500 font-normal">B12, 7th Floor, Silvio Heights, St. Inez Road, Santa Inez, Panjim, Mumbai 403001</span>
+                    Address: <span className="text-gray-500 font-normal">The Trees, Godrej Properties, Vikhroli East, Mumbai, Maharashtra 400079</span>
                   </p>
                   
                 </div>

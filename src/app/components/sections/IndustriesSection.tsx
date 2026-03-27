@@ -4,12 +4,12 @@ import { PrimaryButton } from "@/app/components/buttons/PrimaryButton";
 import { Check } from "lucide-react";
 
 const industries = [
-  "Real Estate (Off-Plan & Secondary Market)",
+  "Real Estate & Property (Residential, Commercial, Off-Plan)",
   "Healthcare & Medical Services",
-  "Hospitality & Luxury Brands",
-  "Finance & Professional Services",
-  "Education & Professional Training",
-  "B2B, Technology & Ecommerce",
+  "Hospitality, F&B & Luxury Brands",
+  "Hospitality, F&B & Luxury Brands",
+  "Education & EdTech",
+  "Enterprise B2B & SaaS",
 ];
 
 export function IndustriesSection() {
@@ -156,15 +156,14 @@ export function IndustriesSection() {
           <p
             className={`text-base md:text-lg text-gray-600 leading-relaxed fade-in-up ${supportingVisible ? "visible" : ""}`}
           >
-            Serving ambitious companies across all sectors seeking measurable
-            growth in competitive India markets.
+            Serving ambitious companies across all industries seeking qualified leads and measurable growth in India's most competitive city.
           </p>
         </div>
 
         {/* CTA Button */}
         <div className="flex justify-center">
           <a
-            href="cal.id/sanket-bolinjkar/discovery-call"
+            href="https://cal.id/sanket-bolinjkar/discovery-call?duration=30"
             target="_blank"
             rel="noopener noreferrer"
           >

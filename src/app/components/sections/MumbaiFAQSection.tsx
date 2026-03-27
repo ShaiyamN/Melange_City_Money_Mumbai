@@ -14,7 +14,7 @@ const faqs: FAQItem[] = [
     answer: 'Pricing varies based on competition, scope, and growth objectives, with proposals aligned to realistic timelines and measurable outcomes.',
   },
   {
-    question: 'How fast can results appear?',
+    question: 'How fast can results appear in Mumbai?',
     answer: 'Paid acquisition can generate leads quickly, while SEO builds momentum over several months depending on competitiveness.',
   },
   {
